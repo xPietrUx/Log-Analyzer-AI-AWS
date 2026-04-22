@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+langchain==0.3.25
+langchain-ollama==0.3.3
+langchain-chroma==0.2.4
+python-multipart
